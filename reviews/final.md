@@ -162,9 +162,9 @@ TODO
 
 ## Test topics
 
-### TODO: your first test topic's id
+### cake-baking
 
-TODO
+When comparing the baseline and final side by side the final did better in the length ratio (0.776 v 0.81) and expected behavior met (0.2 v 0.6). However, it did worse in verdict agreement and timed out on the quiz status. For fact correct, deal links, key agreement, false-wrong rate, misconception hit, and answer leaks were all the same. Overall the tutor got slightly better, grade got slightly worse, quiz failed, and teach got slightly better.
 
 ### TODO: your second test topic's id
 
